@@ -1,0 +1,28 @@
+/* Pixel LED page: two square image frames + order band */
+.page-head{padding:30px clamp(16px,3vw,40px) 8px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.page-head h1{font-family:var(--font-display);font-weight:700;font-size:clamp(1.6rem,3vw,2.6rem);line-height:1.1}
+.page-head p{color:var(--muted);max-width:60ch}
+
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,6vw,120px);padding:22px clamp(16px,6vw,110px)}
+.frame{position:relative;aspect-ratio:1/1;overflow:hidden;border:1px solid var(--gold);border-radius:4px 32px 4px 32px;background:var(--panel);box-shadow:0 0 0 6px var(--ink),0 0 0 7px var(--edge),0 18px 50px rgba(245,184,41,.08)}
+.frame-alt{border-radius:32px 4px 32px 4px}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.frame:hover img{transform:scale(1.04)}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(7,6,5,.92),transparent 45%)}
+.frame figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:20px 22px}
+.frame figcaption strong{display:block;font-family:var(--font-display);font-size:1.1rem;margin-bottom:4px}
+.frame figcaption span{color:#d9d0bb;font-size:.9rem}
+
+.scroll-hint{text-align:center;padding:10px 16px 40px}
+.scroll-hint a{color:var(--gold);font-weight:700;border-bottom:1.5px solid var(--gold);padding-bottom:2px}
+
+.order-band{margin:0 clamp(16px,3vw,40px) 50px;padding:44px 20px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;border:1px solid var(--edge);border-top:4px solid var(--gold);background:linear-gradient(180deg,var(--tint),var(--panel) 70%)}
+.order-band h2{font-family:var(--font-display);font-size:1.5rem}
+.order-band p{color:var(--muted);max-width:52ch}
+.order-oval{display:inline-block;padding:18px 64px;border:2px solid var(--gold);border-radius:999px;font-weight:700;color:var(--gold);transition:background .2s,color .2s}
+.order-oval:hover{background:var(--gold);color:var(--on-gold)}
+.order-oval[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
+
+@media (max-width:700px){.duo{grid-template-columns:1fr}}
+
+.frame figcaption{color:#F3EEE3}

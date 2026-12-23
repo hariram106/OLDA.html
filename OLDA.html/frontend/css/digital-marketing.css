@@ -1,0 +1,8 @@
+/* Digital Marketing page: one large framed banner + order box */
+.banner-frame{position:relative;margin:22px auto 30px;width:min(1120px,calc(100% - 2*clamp(16px,3vw,40px)));border:1px solid var(--gold);border-radius:4px 36px 4px 36px;overflow:hidden;background:var(--panel);box-shadow:0 0 0 6px var(--ink),0 0 0 7px var(--edge),0 18px 50px rgba(245,184,41,.08)}
+.banner-frame img{width:100%;height:auto}
+.banner-cta{position:absolute;left:3%;top:77.4%;width:25.4%;height:8.4%;border-radius:999px;transition:box-shadow .2s}
+.banner-cta:hover,.banner-cta:focus-visible{box-shadow:0 0 0 3px rgba(245,184,41,.75),0 0 24px rgba(245,184,41,.5)}
+.banner-cta[aria-disabled="true"]{cursor:not-allowed}
+.start-row{display:flex;justify-content:center;margin:0 0 24px}
+.start-row .btn{padding:14px 40px;font-size:1.05rem}

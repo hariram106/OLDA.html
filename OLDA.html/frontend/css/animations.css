@@ -1,0 +1,9 @@
+/* One deliberate moment: the hero panels light up in sequence on load */
+@keyframes lightUp{from{filter:brightness(.25) saturate(.6)}to{filter:none}}
+.panel img{animation:lightUp .9s ease-out both}
+.panel-slim img{animation-delay:.1s}
+.panel-pixel img{animation-delay:.35s}
+.panel-digital img{animation-delay:.6s}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
